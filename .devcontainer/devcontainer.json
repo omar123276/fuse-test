@@ -1,0 +1,9 @@
+{
+  "name": "FUSE Development Codespace",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "runArgs": [
+    "--device", "/dev/fuse",
+    "--cap-add", "SYS_ADMIN"
+  ],
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y fuse3 libfuse3-dev"
+}
